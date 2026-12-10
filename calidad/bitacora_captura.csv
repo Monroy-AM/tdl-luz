@@ -63,3 +63,5 @@ ejecucion_id,fuente,inicio_utc,fin_utc,duracion_s,estado,registros,archivo,error
 20261208T082456-8d2f25,cenace_demanda,2026-12-08T08:24:58+00:00,2026-12-08T08:25:00+00:00,1.79,ok,49,data/bronce/cenace_demanda/2026-12-08.csv,,schedule
 20261209T074806-1df07e,cenace_precios,2026-12-09T07:48:06+00:00,2026-12-09T07:48:07+00:00,0.82,ok,576,data/bronce/cenace_precios/2026-12-09.csv,,schedule
 20261209T074806-1df07e,cenace_demanda,2026-12-09T07:48:07+00:00,2026-12-09T07:48:09+00:00,2.02,ok,50,data/bronce/cenace_demanda/2026-12-09.csv,,schedule
+20261210T112450-6b8b91,cenace_precios,2026-12-10T11:24:50+00:00,2026-12-10T11:24:50+00:00,0.61,ok,576,data/bronce/cenace_precios/2026-12-10.csv,,schedule
+20261210T112450-6b8b91,cenace_demanda,2026-12-10T11:24:50+00:00,2026-12-10T11:24:52+00:00,1.86,ok,50,data/bronce/cenace_demanda/2026-12-10.csv,,schedule
