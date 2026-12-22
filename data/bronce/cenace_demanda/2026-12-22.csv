@@ -1,0 +1,50 @@
+fecha_captura,gerencia,hora,demanda_mw,generacion_mw,enlace_mw,pronostico_mw,_fuente,_url,_capturado_utc,_ejecucion_id
+2026-12-22,Occidental,24,8150,4917,,7844,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,1,7437,4362,,7621,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,2,7200,4554,,7305,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,3,7020,4560,,7137,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,4,6917,4530,,7128,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,5,7025,4513,,7110,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,6,7182,4560,,7309,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,7,7628,4962,,7822,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,8,8167,5154,,8253,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,9,8465,5819,,8535,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,10,8571,6392,,8720,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,11,8340,6468,,8616,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,12,8337,6758,,8676,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,13,8449,6994,,8830,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,14,8653,6974,,8919,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,15,8806,6963,,8919,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,16,9084,7167,,9205,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,17,9389,7022,,9460,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,18,9594,6978,,9615,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,19,9834,7368,,9750,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,20,9884,7330,,9934,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,21,9652,6874,,9742,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,22,9446,6317,,9535,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,23, , ,,9238,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,Occidental,24, , ,,8886,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,1,32223,32526,,32193,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,2,31187,31470,,31008,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,3,30313,30603,,30335,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,4,29990,30271,,29937,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,5,29923,30237,,29870,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,6,30327,30633,,30639,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,7,31581,31870,,32321,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,8,33064,33357,,33549,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,9,34200,34502,,34771,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,10,35059,35344,,35425,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,11,34830,35108,,35499,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,12,35195,35453,,35742,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,13,35428,35670,,35985,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,14,35701,35997,,36286,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,15,36253,36560,,36616,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,16,37024,37262,,37459,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,17,37827,38067,,38310,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,18,38324,38540,,38888,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,19,39682,39882,,39913,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,20,39918,40178,,40401,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,21,39500,39764,,39985,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,22,38774,39045,,39340,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,23, , ,,38114,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
+2026-12-22,SIN,24, , ,,36669,cenace_demanda,https://www.cenace.gob.mx/GraficaDemanda.aspx,2026-12-22T04:02:21+00:00,20261222T040219-ea063e
